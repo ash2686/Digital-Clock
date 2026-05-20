@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Digital Clock</title>
+</head>
+<body>
+        <div class="main-container">
+              <div class="options">
+                    <div class="option-block">
+                        <label for="background">Background</label>
+                        <select name="background" id="background">
+                            <option value="" hidden>Choose</option>
+                            <option value="black">Black</option>
+                            <option value="white">White</option>
+                        </select>
+                    </div>
+                   <div class="option-block">
+                     <label for="color">Color</label>
+                            <select id="color" name="color">
+                                <option value="" hidden>Choose</option>
+                                <option value="red">Red</option>
+                                <option value="green">Green</option>
+                                <option value="blue">Blue</option>
+                                <option value="orange">Orange</option>
+                                <option value="white">White</option>
+                                <option value="black">Black</option>
+                            </select>
+                   </div>
+
+                   <div class="divider"></div>
+
+                   <div class="option-block">
+                          <label for="font">Font</label>
+                            <select id="font" name="font">
+                                <option value="" hidden>Choose</option>
+                                <option value="'Wallpoet', sans-serif">Wallpoet</option>
+                                <option value='"Rye", seri'>Rye</option>
+                                <option value='"Rubik Dirt", system-ui'>Rubik Dirt</option>
+                                <option value='"Emblema One", system-ui'>Emblema One</option>
+                                <option value="'Train One', system-ui">Train One</option>
+                            </select>
+                   </div>
+              </div>
+
+            <div class="clock-container">
+                
+                <div class="main-clock"><span id="mt"></span><span id="seconds"></span><span id="ampm"></span></div>
+                <div class="date-block"><span id="cDate">Date</span><span id ="cDay">Day</span></div>
+            </div>
+        </div>
+    
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Emblema+One&family=Rubik+Dirt&family=Rye&family=Train+One&family=Wallpoet&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: "Wallpoet", sans-serif; */
+    /* font-family: "Train One", system-ui; */
+    
+       /* font-family: "Rye", seri */
+
+       /* font-family: "Rubik Dirt", system-ui */
+       /* font-family: "Emblema One", system-ui */
+     
+     /* color: green */
+    
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+.main-container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    position: relative;
+}
+
+.main-container .options{
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50%;
+    height: 6%;
+    border: 2px solid white;
+    /* background-color: white; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 5px;
+    color:white;
+}
+
+/* .main-container .options .divider{
+    height: 70%;
+    width: 1px;
+    background-color: white;
+} */
+
+.main-container .options .option-block{
+    width: 49%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.main-container .options .option-block label{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container .options .option-block select{
+    padding: 0 1rem;
+    width: 50%;
+    height: 100%;
+    font-weight: bolder;
+    border-radius: 5px;
+}
+
+.main-container .clock-container{
+    width: 80%;
+    height: 80%;
+    /* border: 1px solid white; */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* font-size: 1.2rem; */
+}
+
+.main-container .clock-container .main-clock{
+    height: 60%;
+    width: 100%;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12rem;
+    position: relative;
+}
+
+.main-container .clock-container .main-clock #seconds{
+    position: absolute;
+    bottom: 22%;
+    right: 15%;
+    font-size: 3rem;
+}
+
+#ampm{
+    position: absolute;
+    top: 22%;
+    right: 15%;
+    font-size: 3rem;
+}
+
+.main-container .clock-container .date-block{
+    height: 20%;
+    width: 100%;
+    /* border: 1px solid green; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 3rem;
+    padding: 0 12rem;
+}
