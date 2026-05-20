@@ -123,3 +123,56 @@ html,body{
     font-size: 3rem;
     padding: 0 12rem;
 }
+
+
+@media (max-width: 767px) {
+
+    .main-container .options{
+        width: 100%;
+    }
+
+    .main-container .clock-container{
+        width: 90%;
+        height: 90%;
+    }
+
+    .main-container .clock-container .main-clock{
+        font-size: 5rem;
+    }   
+
+    .main-container .clock-container .date-block{
+        font-size: 1rem;
+        /* border: 1px solid red; */
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: space-evenly;
+        align-items: center;
+          /* border: 1px solid yellow; */
+           /* background-color: yellow; */
+        width: 100%;
+    } 
+
+
+
+    #cDate{
+        /* border: 1px solid red; */
+        width: 100vw;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 2rem;
+    }
+
+    #cDay{
+        /* border: 1px solid blue; */
+        width: 100vw;
+        height: 100%;
+        display: flex;
+
+        justify-content: center;
+        align-items: center;
+        font-size: 2rem;
+    }   
+
+}
